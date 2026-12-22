@@ -50,7 +50,7 @@
 <!-- Retro Arcade Top HUD -->
 <g id="arcade-hud">
   <!-- SCORE -->
-  <text x="24" y="32"><tspan class="hud-label-gold">SCORE: </tspan><tspan class="hud-val-gold">1,072,000 PTS</tspan></text>
+  <text x="24" y="32"><tspan class="hud-label-gold">SCORE: </tspan><tspan class="hud-val-gold">1,094,000 PTS</tspan></text>
 
   <!-- RANK / LEVEL -->
   <text x="320" y="32"><tspan class="hud-label-cyan">RANK: </tspan><tspan class="hud-val-cyan">LVL 42 · SOFTWARE ENGINEER</tspan></text>
@@ -431,10 +431,7 @@
   <rect x="878" y="124" width="14" height="14" rx="2.5" fill="#30a14e" stroke="#34D399" stroke-width="0.35"><title>9 power units on 2026-10-13</title></rect>
   <rect x="878" y="142" width="14" height="14" rx="2.5" fill="#9be9a8" stroke="#34D399" stroke-width="0.35"><title>2 power units on 2026-10-14</title></rect>
   <rect x="878" y="160" width="14" height="14" rx="2.5" fill="#9be9a8" stroke="#34D399" stroke-width="0.35"><title>1 power units on 2026-10-15</title></rect>
-  <rect x="878" y="178" width="14" height="14" rx="2.5" fill="#30a14e" stroke="#34D399" stroke-width="0.35">
-    <animate attributeName="fill" dur="18s" repeatCount="indefinite" values="#30a14e; #30a14e; #30a14e; #FFFFFF; #38BDF8; #30a14e; #30a14e; #30a14e; #FFFFFF; #38BDF8; #30a14e; #30a14e; #30a14e" keyTimes="0.0000; 0.0001; 0.3287; 0.3427; 0.3507; 0.3547; 0.5000; 0.6433; 0.6573; 0.6653; 0.6693; 0.9999; 1.0000"/>
-    <title>11 power units on 2026-10-16</title>
-  </rect>
+  <rect x="878" y="178" width="14" height="14" rx="2.5" fill="#30a14e" stroke="#34D399" stroke-width="0.35"><title>11 power units on 2026-10-16</title></rect>
   <rect x="878" y="196" width="14" height="14" rx="2.5" fill="#40c463" stroke="#34D399" stroke-width="0.35"><title>6 power units on 2026-10-17</title></rect>
   <rect x="896" y="88" width="14" height="14" rx="2.5" fill="#216e39" stroke="#34D399" stroke-width="0.35"><title>14 power units on 2026-10-18</title></rect>
   <rect x="896" y="106" width="14" height="14" rx="2.5" fill="#40c463" stroke="#34D399" stroke-width="0.35"><title>6 power units on 2026-10-19</title></rect>
@@ -504,7 +501,10 @@
   <rect x="1040" y="196" width="14" height="14" rx="2.5" fill="#40c463" stroke="#34D399" stroke-width="0.35"><title>6 power units on 2026-12-19</title></rect>
   <rect x="1058" y="88" width="14" height="14" rx="2.5" fill="#9be9a8" stroke="#34D399" stroke-width="0.35"><title>4 power units on 2026-12-20</title></rect>
   <rect x="1058" y="106" width="14" height="14" rx="2.5" fill="#30a14e" stroke="#34D399" stroke-width="0.35"><title>11 power units on 2026-12-21</title></rect>
-  <rect x="1058" y="124" width="14" height="14" rx="2.5" fill="#9be9a8" stroke="#34D399" stroke-width="0.35"><title>2 power units on 2026-12-22</title></rect>
+  <rect x="1058" y="124" width="14" height="14" rx="2.5" fill="#216e39" stroke="#34D399" stroke-width="0.35">
+    <animate attributeName="fill" dur="18s" repeatCount="indefinite" values="#216e39; #216e39; #216e39; #38BDF8; #216e39; #FFFFFF; #216e39; #FFFFFF; #216e39; #38BDF8; #216e39; #216e39; #216e39" keyTimes="0.0000; 0.0001; 0.4860; 0.4990; 0.4999; 0.5000; 0.5002; 0.5004; 0.5006; 0.5080; 0.5120; 0.9999; 1.0000"/>
+    <title>24 power units on 2026-12-22</title>
+  </rect>
   <rect x="1058" y="142" width="14" height="14" rx="2.5" fill="#0F172A" stroke="#1E293B" stroke-width="0.75"><title>0 power units on untracked</title></rect>
   <rect x="1058" y="160" width="14" height="14" rx="2.5" fill="#0F172A" stroke="#1E293B" stroke-width="0.75"><title>0 power units on untracked</title></rect>
   <rect x="1058" y="178" width="14" height="14" rx="2.5" fill="#0F172A" stroke="#1E293B" stroke-width="0.75"><title>0 power units on untracked</title></rect>
@@ -544,14 +544,14 @@
     <animate attributeName="opacity" dur="18s" repeatCount="indefinite" values="0; 0; 0; 1; 1; 0; 0; 0; 1; 1; 0; 0; 0" keyTimes="0.0000; 0.0001; 0.3078; 0.3098; 0.3218; 0.3298; 0.5000; 0.6642; 0.6662; 0.6782; 0.6862; 0.9999; 1.0000"/>
   </g>
   <g class="lock-bracket" opacity="0">
-    <path d="M875 179 V175 H879 M891 175 H895 V179 M895 191 V195 H891 M879 195 H875 V191" fill="none" stroke="#FACC15" stroke-width="1.5"/>
-    <circle cx="885" cy="185" r="2" fill="#FACC15"/>
-    <animate attributeName="opacity" dur="18s" repeatCount="indefinite" values="0; 0; 0; 1; 1; 0; 0; 0; 1; 1; 0; 0; 0" keyTimes="0.0000; 0.0001; 0.3287; 0.3307; 0.3427; 0.3507; 0.5000; 0.6433; 0.6453; 0.6573; 0.6653; 0.9999; 1.0000"/>
-  </g>
-  <g class="lock-bracket" opacity="0">
     <path d="M929 125 V121 H933 M945 121 H949 V125 M949 137 V141 H945 M933 141 H929 V137" fill="none" stroke="#FACC15" stroke-width="1.5"/>
     <circle cx="939" cy="131" r="2" fill="#FACC15"/>
     <animate attributeName="opacity" dur="18s" repeatCount="indefinite" values="0; 0; 0; 1; 1; 0; 0; 0; 1; 1; 0; 0; 0" keyTimes="0.0000; 0.0001; 0.3529; 0.3549; 0.3669; 0.3749; 0.5000; 0.6191; 0.6211; 0.6331; 0.6411; 0.9999; 1.0000"/>
+  </g>
+  <g class="lock-bracket" opacity="0">
+    <path d="M1055 125 V121 H1059 M1071 121 H1075 V125 M1075 137 V141 H1071 M1059 141 H1055 V137" fill="none" stroke="#FACC15" stroke-width="1.5"/>
+    <circle cx="1065" cy="131" r="2" fill="#FACC15"/>
+    <animate attributeName="opacity" dur="18s" repeatCount="indefinite" values="0; 0; 0; 1; 0; 1; 0; 1; 0; 1; 0; 0; 0" keyTimes="0.0000; 0.0001; 0.4860; 0.4880; 0.4990; 0.5000; 0.5002; 0.5004; 0.5006; 0.5021; 0.5080; 0.9999; 1.0000"/>
   </g>
 </g>
 
@@ -601,18 +601,18 @@
     <animate attributeName="opacity" dur="18s" repeatCount="indefinite" values="0; 0; 0; 1; 1; 0; 0; 0; 1; 1; 0; 0; 0" keyTimes="0.0000; 0.0001; 0.3208; 0.3218; 0.3298; 0.3318; 0.5000; 0.6772; 0.6782; 0.6862; 0.6882; 0.9999; 1.0000"/>
   </g>
   <g class="railgun-lance" opacity="0">
-    <line x1="881.5" y1="256" x2="881.5" y2="185" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
-    <line x1="881.5" y1="256" x2="881.5" y2="185" stroke="#38BDF8" stroke-width="4.5" stroke-opacity="0.45" stroke-linecap="round"/>
-    <line x1="888.5" y1="256" x2="888.5" y2="185" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
-    <line x1="888.5" y1="256" x2="888.5" y2="185" stroke="#38BDF8" stroke-width="4.5" stroke-opacity="0.45" stroke-linecap="round"/>
-    <animate attributeName="opacity" dur="18s" repeatCount="indefinite" values="0; 0; 0; 1; 1; 0; 0; 0; 1; 1; 0; 0; 0" keyTimes="0.0000; 0.0001; 0.3417; 0.3427; 0.3507; 0.3527; 0.5000; 0.6563; 0.6573; 0.6653; 0.6673; 0.9999; 1.0000"/>
-  </g>
-  <g class="railgun-lance" opacity="0">
     <line x1="935.5" y1="256" x2="935.5" y2="131" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
     <line x1="935.5" y1="256" x2="935.5" y2="131" stroke="#38BDF8" stroke-width="4.5" stroke-opacity="0.45" stroke-linecap="round"/>
     <line x1="942.5" y1="256" x2="942.5" y2="131" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
     <line x1="942.5" y1="256" x2="942.5" y2="131" stroke="#38BDF8" stroke-width="4.5" stroke-opacity="0.45" stroke-linecap="round"/>
     <animate attributeName="opacity" dur="18s" repeatCount="indefinite" values="0; 0; 0; 1; 1; 0; 0; 0; 1; 1; 0; 0; 0" keyTimes="0.0000; 0.0001; 0.3659; 0.3669; 0.3749; 0.3769; 0.5000; 0.6321; 0.6331; 0.6411; 0.6431; 0.9999; 1.0000"/>
+  </g>
+  <g class="railgun-lance" opacity="0">
+    <line x1="1061.5" y1="256" x2="1061.5" y2="131" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="1061.5" y1="256" x2="1061.5" y2="131" stroke="#38BDF8" stroke-width="4.5" stroke-opacity="0.45" stroke-linecap="round"/>
+    <line x1="1068.5" y1="256" x2="1068.5" y2="131" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+    <line x1="1068.5" y1="256" x2="1068.5" y2="131" stroke="#38BDF8" stroke-width="4.5" stroke-opacity="0.45" stroke-linecap="round"/>
+    <animate attributeName="opacity" dur="18s" repeatCount="indefinite" values="0; 0; 0; 1; 0; 1; 0; 1; 0; 1; 0; 0; 0" keyTimes="0.0000; 0.0001; 0.4990; 0.4992; 0.4999; 0.5000; 0.5002; 0.5004; 0.5006; 0.5080; 0.5100; 0.9999; 1.0000"/>
   </g>
 </g>
 
@@ -674,21 +674,21 @@
     </circle>
   </g>
   <g class="explosive-impact">
-    <circle cx="885" cy="185" r="0" fill="none" stroke="#FACC15" stroke-width="1.8" class="shockwave-primary" opacity="0">
-      <animate attributeName="r" dur="18s" repeatCount="indefinite" values="0; 0; 0; 3; 14; 0; 0; 3; 14; 0; 0" keyTimes="0.0000; 0.0001; 0.3417; 0.3427; 0.3507; 0.5000; 0.6563; 0.6573; 0.6653; 0.9999; 1.0000"/>
-      <animate attributeName="opacity" dur="18s" repeatCount="indefinite" values="0; 0; 0; 1; 0; 0; 0; 1; 0; 0; 0" keyTimes="0.0000; 0.0001; 0.3417; 0.3427; 0.3507; 0.5000; 0.6563; 0.6573; 0.6653; 0.9999; 1.0000"/>
-    </circle>
-    <circle cx="885" cy="185" r="4" fill="#FFFFFF" opacity="0">
-      <animate attributeName="opacity" dur="18s" repeatCount="indefinite" values="0; 0; 0; 1; 0; 0; 0; 1; 0; 0; 0" keyTimes="0.0000; 0.0001; 0.3417; 0.3427; 0.3507; 0.5000; 0.6563; 0.6573; 0.6653; 0.9999; 1.0000"/>
-    </circle>
-  </g>
-  <g class="explosive-impact">
     <circle cx="939" cy="131" r="0" fill="none" stroke="#FACC15" stroke-width="1.8" class="shockwave-primary" opacity="0">
       <animate attributeName="r" dur="18s" repeatCount="indefinite" values="0; 0; 0; 3; 14; 0; 0; 3; 14; 0; 0" keyTimes="0.0000; 0.0001; 0.3659; 0.3669; 0.3749; 0.5000; 0.6321; 0.6331; 0.6411; 0.9999; 1.0000"/>
       <animate attributeName="opacity" dur="18s" repeatCount="indefinite" values="0; 0; 0; 1; 0; 0; 0; 1; 0; 0; 0" keyTimes="0.0000; 0.0001; 0.3659; 0.3669; 0.3749; 0.5000; 0.6321; 0.6331; 0.6411; 0.9999; 1.0000"/>
     </circle>
     <circle cx="939" cy="131" r="4" fill="#FFFFFF" opacity="0">
       <animate attributeName="opacity" dur="18s" repeatCount="indefinite" values="0; 0; 0; 1; 0; 0; 0; 1; 0; 0; 0" keyTimes="0.0000; 0.0001; 0.3659; 0.3669; 0.3749; 0.5000; 0.6321; 0.6331; 0.6411; 0.9999; 1.0000"/>
+    </circle>
+  </g>
+  <g class="explosive-impact">
+    <circle cx="1065" cy="131" r="0" fill="none" stroke="#FACC15" stroke-width="1.8" class="shockwave-primary" opacity="0">
+      <animate attributeName="r" dur="18s" repeatCount="indefinite" values="0; 0; 0; 14; 3; 0; 3; 0; 14; 0; 0" keyTimes="0.0000; 0.0001; 0.4990; 0.4992; 0.5000; 0.5002; 0.5004; 0.5006; 0.5080; 0.9999; 1.0000"/>
+      <animate attributeName="opacity" dur="18s" repeatCount="indefinite" values="0; 0; 0; 0; 1; 0; 1; 0; 0; 0; 0" keyTimes="0.0000; 0.0001; 0.4990; 0.4992; 0.5000; 0.5002; 0.5004; 0.5006; 0.5080; 0.9999; 1.0000"/>
+    </circle>
+    <circle cx="1065" cy="131" r="4" fill="#FFFFFF" opacity="0">
+      <animate attributeName="opacity" dur="18s" repeatCount="indefinite" values="0; 0; 0; 0; 1; 0; 1; 0; 0; 0; 0" keyTimes="0.0000; 0.0001; 0.4990; 0.4992; 0.5000; 0.5002; 0.5004; 0.5006; 0.5080; 0.9999; 1.0000"/>
     </circle>
   </g>
 </g>
